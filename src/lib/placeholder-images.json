@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tutor1",
+      "description": "A friendly looking tutor",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2OTYwMzc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "tutor2",
+      "description": "A professional tutor in a library",
+      "imageUrl": "https://images.unsplash.com/photo-1511629091441-ee46146481b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWFjaGVyfGVufDB8fHx8MTc2OTY3OTI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher"
+    },
+    {
+      "id": "tutor3",
+      "description": "A tutor explaining something on a whiteboard",
+      "imageUrl": "https://images.unsplash.com/photo-1596722350768-24e1bd412882?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHRlYWNoaW5nfGVufDB8fHx8MTc2OTY3OTI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman teaching"
+    },
+    {
+      "id": "tutor4",
+      "description": "A male tutor with glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1618077360395-f3068be8e001?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2OTU5ODYwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "tutor5",
+      "description": "A young female tutor",
+      "imageUrl": "https://images.unsplash.com/photo-1536351177167-7275d582546e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMHdvbWFufGVufDB8fHx8MTc2OTU5MTQ1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young woman"
+    },
+    {
+      "id": "tutor6",
+      "description": "A senior tutor",
+      "imageUrl": "https://images.unsplash.com/photo-1596819648147-daf710ec0ff9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW5pb3IlMjBtYW58ZW58MHx8fHwxNzY5NjczMTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior man"
+    },
+    {
+      "id": "avatar1",
+      "description": "A student avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2OTY1MDE3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "avatar2",
+      "description": "A student avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1616002411355-49593fd89721?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzY5NTgyODA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "avatar3",
+      "description": "A student avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1611608822772-43a28a830759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBmYWNlfGVufDB8fHx8MTc2OTY1NDA4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man face"
+    },
+    {
+      "id": "avatar4",
+      "description": "A student avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYWNlfGVufDB8fHx8MTc2OTY3OTI1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face"
+    }
+  ]
 }
