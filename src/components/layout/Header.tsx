@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { GraduationCap, LogOut } from 'lucide-react';
+import { GraduationCap, LogOut, BotMessageSquare } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/context/AuthContext';
 import { getAuth, signOut } from 'firebase/auth';
@@ -43,6 +43,13 @@ export default function Header() {
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               AI Matcher
+            </Link>
+            <Link
+              href="/chatbot"
+              className="transition-colors hover:text-foreground/80 text-foreground/60 flex items-center"
+            >
+              <BotMessageSquare className="mr-2 h-4 w-4" />
+              Chatbot
             </Link>
           </nav>
         </div>

@@ -1,7 +1,7 @@
 'use client';
 
 import { useFormState, useFormStatus } from 'react-dom';
-import { getTutorRecommendations, FormState } from '@/lib/actions';
+import { getTutorRecommendations, MatcherState } from '@/lib/actions';
 import { Textarea } from '@/components/ui/textarea';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -10,7 +10,7 @@ import { useToast } from '@/hooks/use-toast';
 import { Wand2, UserCheck, LoaderCircle } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 
-const initialState: FormState = null;
+const initialState: MatcherState = null;
 
 function SubmitButton() {
   const { pending } = useFormStatus();
