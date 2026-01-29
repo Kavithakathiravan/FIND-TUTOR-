@@ -18,3 +18,9 @@ export interface Tutor {
   imageId: string;
   bio: string;
 }
+
+export interface User {
+  uid: string;
+  email: string | null;
+  displayName: string | null;
+}
