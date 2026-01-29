@@ -1,3 +1,5 @@
+'use client';
+
 import MatcherForm from '@/components/ai/MatcherForm';
 import { motion } from 'framer-motion';
 

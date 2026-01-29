@@ -1,3 +1,5 @@
+'use client';
+
 import ChatInterface from '@/components/chatbot/ChatInterface';
 import { motion } from 'framer-motion';
 
